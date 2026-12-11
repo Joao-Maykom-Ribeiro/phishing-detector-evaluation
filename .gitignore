@@ -1,0 +1,20 @@
+# Ambiente e caches
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+
+# Dados e modelos: não versionados (licenças próprias, ver README; modelos se regeneram com os notebooks 01 e 02)
+data/
+data/external/
+models/
+*.joblib
+
+# Credenciais e segredos
+.env*
+kaggle.json
+.kaggle/
+*token*
+*secret*
+*credential*
+*.pem
+*.key
